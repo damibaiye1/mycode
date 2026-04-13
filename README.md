@@ -1,0 +1,2 @@
+# mycode
+Training Terraform code
